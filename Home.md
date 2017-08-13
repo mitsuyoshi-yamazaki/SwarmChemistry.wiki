@@ -4,7 +4,7 @@ Welcome to the SwarmChemistry wiki!
 
 ## Versioning
 
-**Use agvtool**
+**Use agvtool** 
 
 ### Set version
 
@@ -17,3 +17,6 @@ $ agvtool new-marketing-version 1.2.3
 ```shell
 agvtool next-version
 ```
+[^1]
+
+[^1]: Set build number manually for Demo_iOS and Demo_Mac targets.
